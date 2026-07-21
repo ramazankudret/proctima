@@ -1,0 +1,8 @@
+# Tasarım aracının ham dışa aktarımı (kaynak) — yayınlanan siteye dahil değil
+_source/
+
+# Sistem / editör dosyaları
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
